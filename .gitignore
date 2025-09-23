@@ -2,7 +2,6 @@
 /node_modules/
 
 # Environment variables file
-.env
 
 # Logs
 npm-debug.log*
@@ -21,8 +20,11 @@ Thumbs.db
 coverage/
 
 # Optional: IDE settings (e.g., VS Code)
-/.vscode/
 
 # Optional: npm package lock files (if not using)
 package-lock.json
 yarn.lock
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
