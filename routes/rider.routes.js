@@ -1,0 +1,11 @@
+const {registerRider,loginRider,getRiderProfile,logoutRider}=require('../controllers/rider.controller');
+const express = require('express');
+const router = express.Router();
+const cookieParser = require('cookie-parser');  
+const {riderAuth} = require('../middlewares/auth.middleware');
+router.use(cookieParser());
+router.post('/register',registerRider);
+router.post('/login',loginRider);
+router.get('/profile/',riderAuth,getRiderProfile);
+router.post('/logout',riderAuth,logoutRider);
+module.exports = router;    

@@ -1,0 +1,28 @@
+# Node.js dependencies
+/node_modules/
+
+# Environment variables file
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Build output (if any build process)
+/dist/
+/build/
+
+# Coverage directory (if using code coverage tools)
+coverage/
+
+# Optional: IDE settings (e.g., VS Code)
+/.vscode/
+
+# Optional: npm package lock files (if not using)
+package-lock.json
+yarn.lock
